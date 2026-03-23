@@ -153,8 +153,8 @@ npm test
 
 ## AI Tools Used
 
-- Claude (Anthropic) — used for code generation, architecture, and PDF parsing strategy.
-  Approximately 80% of the code was generated with Claude assistance.
+- Claude (Anthropic) — used for architecture, and PDF parsing strategy.
+- Cursor — used for development.
 
 ---
 
